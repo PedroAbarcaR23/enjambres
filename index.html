@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enjambres Roboticos y Feromonas Virtuales</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="deck" aria-live="polite">
+    <aside class="rail" aria-label="Navegacion de la presentacion">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <span>Enjambres</span>
+      </div>
+      <nav class="toc" id="toc"></nav>
+      <div class="progress-wrap">
+        <span id="slideCounter">01 / 12</span>
+        <div class="progress"><span id="progressBar"></span></div>
+      </div>
+    </aside>
+
+    <section class="slides" id="slides">
+      <article class="slide active" data-title="Inicio">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow">Presentacion educativa</p>
+            <h1>Enjambres roboticos, feromonas virtuales e IA</h1>
+            <p class="lead">Una guia clara para entender como grupos de robots pueden coordinarse sin un jefe central, dejar rastros digitales en el ambiente y aprender mejores decisiones con IA.</p>
+            <div class="hero-stats">
+              <span><strong>12</strong> diapositivas</span>
+              <span><strong>3</strong> ideas clave</span>
+            </div>
+          </div>
+          <div class="hero-visual" role="img" aria-label="Enjambre de robots conectados por senales virtuales">
+            <div class="field">
+              <span class="robot r1"></span>
+              <span class="robot r2"></span>
+              <span class="robot r3"></span>
+              <span class="robot r4"></span>
+              <span class="robot r5"></span>
+              <span class="trail t1"></span>
+              <span class="trail t2"></span>
+              <span class="trail t3"></span>
+              <span class="beacon"></span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Que es">
+        <div class="split">
+          <div>
+            <p class="eyebrow">Base del tema</p>
+            <h2>Que es un enjambre robotico</h2>
+            <p>Un enjambre robotico es un conjunto de robots relativamente simples que trabajan como grupo para resolver una tarea. La inteligencia no esta solo en un robot: emerge de la interaccion entre muchos robots, sus reglas locales y el ambiente.</p>
+            <div class="definition">
+              <strong>Idea central:</strong> muchos agentes pequenos, reglas simples, comunicacion local y comportamiento colectivo poderoso.
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Principios</h3>
+            <ul class="check-list">
+              <li>Descentralizacion: no depende de un unico controlador.</li>
+              <li>Robustez: si un robot falla, el grupo puede continuar.</li>
+              <li>Escalabilidad: se pueden sumar mas robots al sistema.</li>
+              <li>Autoorganizacion: el orden aparece desde decisiones locales.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Inspiracion">
+        <p class="eyebrow">Biologia como modelo</p>
+        <h2>La inspiracion viene de insectos sociales</h2>
+        <div class="three-grid">
+          <div class="info-card">
+            <div class="icon ant"></div>
+            <h3>Hormigas</h3>
+            <p>Encuentran rutas eficientes dejando feromonas quimicas que otras hormigas siguen y refuerzan.</p>
+          </div>
+          <div class="info-card">
+            <div class="icon bee"></div>
+            <h3>Abejas</h3>
+            <p>Distribuyen exploracion, comunican hallazgos y seleccionan opciones mediante senales colectivas.</p>
+          </div>
+          <div class="info-card">
+            <div class="icon flock"></div>
+            <h3>Bandadas</h3>
+            <p>Mantienen formaciones complejas usando reglas simples: separarse, alinearse y cohesionarse.</p>
+          </div>
+        </div>
+        <p class="note">En robotica, esas ideas se convierten en algoritmos para exploracion, busqueda, transporte, vigilancia y rescate.</p>
+      </article>
+
+      <article class="slide" data-title="Feromonas">
+        <div class="split wide">
+          <div>
+            <p class="eyebrow">Concepto central</p>
+            <h2>Que son las feromonas virtuales</h2>
+            <p>Las feromonas virtuales son marcas digitales que los robots dejan en un mapa, una red, una nube de datos o directamente en sensores compartidos. Funcionan como senales persistentes: indican donde ya se busco, donde hay una ruta buena, donde hay peligro o donde conviene concentrar robots.</p>
+            <p>No son sustancias reales. Son informacion con posicion, intensidad, tiempo de vida y significado.</p>
+          </div>
+          <div class="pheromone-card">
+            <div class="map">
+              <span class="node start">A</span>
+              <span class="node goal">B</span>
+              <span class="heat h1"></span>
+              <span class="heat h2"></span>
+              <span class="heat h3"></span>
+              <span class="mini-bot b1"></span>
+              <span class="mini-bot b2"></span>
+              <span class="mini-bot b3"></span>
+            </div>
+            <p>Mas intensidad significa senal mas atractiva, mas reciente o mas confiable.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Propiedades">
+        <p class="eyebrow">Como se comportan</p>
+        <h2>Propiedades de una feromona virtual</h2>
+        <div class="matrix">
+          <div>
+            <h3>Deposito</h3>
+            <p>Un robot escribe una senal cuando detecta comida, victimas, obstaculos, una ruta o una zona ya visitada.</p>
+          </div>
+          <div>
+            <h3>Evaporacion</h3>
+            <p>La senal pierde fuerza con el tiempo para evitar que el sistema quede atrapado en informacion vieja.</p>
+          </div>
+          <div>
+            <h3>Difusion</h3>
+            <p>La senal puede expandirse a celdas vecinas para crear gradientes que guian el movimiento.</p>
+          </div>
+          <div>
+            <h3>Refuerzo</h3>
+            <p>Si varios robots confirman una ruta o hallazgo, la intensidad aumenta y el grupo la prioriza.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Para que sirven">
+        <p class="eyebrow">Aplicaciones</p>
+        <h2>Para que sirven las feromonas virtuales</h2>
+        <div class="use-cases">
+          <div class="use-case">
+            <span>01</span>
+            <h3>Exploracion</h3>
+            <p>Marcan zonas visitadas para distribuir robots y cubrir mas area con menos repeticion.</p>
+          </div>
+          <div class="use-case">
+            <span>02</span>
+            <h3>Rutas eficientes</h3>
+            <p>Permiten que el grupo descubra caminos cortos o seguros sin que un servidor calcule todo.</p>
+          </div>
+          <div class="use-case">
+            <span>03</span>
+            <h3>Asignacion de tareas</h3>
+            <p>Atraen robots hacia trabajos urgentes o los repelen de zonas saturadas.</p>
+          </div>
+          <div class="use-case">
+            <span>04</span>
+            <h3>Memoria colectiva</h3>
+            <p>Convierten el ambiente en una memoria compartida que todos pueden leer y modificar.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Ciclo">
+        <p class="eyebrow">Mecanica</p>
+        <h2>El ciclo de decision en un enjambre</h2>
+        <div class="cycle">
+          <div><strong>1</strong><span>Detectar</span><p>Sensores leen posicion, obstaculos, objetivos y senales.</p></div>
+          <div><strong>2</strong><span>Depositar</span><p>El robot deja una feromona segun lo que encontro.</p></div>
+          <div><strong>3</strong><span>Leer</span><p>Otros robots interpretan la intensidad cercana.</p></div>
+          <div><strong>4</strong><span>Actuar</span><p>El grupo ajusta rutas, prioridades y cobertura.</p></div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Arquitectura">
+        <p class="eyebrow">Implementacion</p>
+        <h2>Como se implementan en sistemas reales</h2>
+        <div class="architecture">
+          <div class="layer"><span>Robots</span><p>Sensores, motores, bateria, microcontrolador, comunicacion local.</p></div>
+          <div class="layer"><span>Mapa compartido</span><p>Cuadricula, grafo, coordenadas GPS, nube 3D o mapa SLAM.</p></div>
+          <div class="layer"><span>Motor de feromonas</span><p>Deposito, evaporacion, difusion, lectura y reglas de decision.</p></div>
+          <div class="layer"><span>IA</span><p>Aprendizaje, prediccion, adaptacion, vision, optimizacion y coordinacion.</p></div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="IA">
+        <div class="split">
+          <div>
+            <p class="eyebrow">La nueva capa inteligente</p>
+            <h2>Como entra la inteligencia artificial</h2>
+            <p>La IA no reemplaza la logica de enjambre: la potencia. Puede aprender que feromonas depositar, cuanto deben durar, que rutas son prometedoras y cuando conviene explorar en lugar de seguir una senal fuerte.</p>
+          </div>
+          <div class="ai-list">
+            <div><strong>Aprendizaje por refuerzo</strong><p>Robots aprenden politicas de movimiento por recompensas.</p></div>
+            <div><strong>Vision artificial</strong><p>Detecta victimas, cultivos, grietas, objetos o zonas peligrosas.</p></div>
+            <div><strong>Modelos predictivos</strong><p>Anticipan congestion, consumo de energia o fallas.</p></div>
+            <div><strong>Planificacion multiagente</strong><p>Coordina robots con objetivos diferentes y recursos limitados.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Ventajas">
+        <p class="eyebrow">Por que importa</p>
+        <h2>Ventajas y limites</h2>
+        <div class="pros-cons">
+          <div>
+            <h3>Ventajas</h3>
+            <ul>
+              <li>Funciona con comunicacion limitada.</li>
+              <li>Es robusto ante fallas individuales.</li>
+              <li>Escala bien con muchos robots.</li>
+              <li>Produce adaptacion sin control central pesado.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Limites</h3>
+            <ul>
+              <li>Puede atascarse en rutas suboptimas.</li>
+              <li>Requiere buen manejo del ruido y la evaporacion.</li>
+              <li>La simulacion puede no coincidir con el mundo real.</li>
+              <li>La seguridad importa si hay robots fisicos cerca de personas.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Casos">
+        <p class="eyebrow">Donde se usa</p>
+        <h2>Casos de uso potentes</h2>
+        <div class="case-strip">
+          <div><span class="case-icon rescue"></span><h3>Rescate</h3><p>Explorar edificios o zonas peligrosas y marcar rutas seguras.</p></div>
+          <div><span class="case-icon farm"></span><h3>Agricultura</h3><p>Distribuir drones para monitorear cultivos, plagas o riego.</p></div>
+          <div><span class="case-icon warehouse"></span><h3>Logistica</h3><p>Coordinar robots moviendo paquetes sin congestionarse.</p></div>
+          <div><span class="case-icon ocean"></span><h3>Ambiente</h3><p>Seguir contaminantes, mapear incendios o estudiar ecosistemas.</p></div>
+        </div>
+      </article>
+
+      <article class="slide" data-title="Cierre">
+        <div class="closing">
+          <p class="eyebrow">Mensaje final</p>
+          <h2>Las feromonas virtuales convierten el ambiente en una memoria inteligente</h2>
+          <p>Un enjambre robotico es fuerte porque reparte inteligencia entre muchos agentes. Las feromonas virtuales le dan al grupo una forma de recordar, coordinarse y adaptarse. La IA esta llevando esa idea a sistemas que aprenden, predicen y toman mejores decisiones en escenarios reales.</p>
+          <div class="takeaways">
+            <span>Enjambre = inteligencia colectiva</span>
+            <span>Feromona virtual = senal digital</span>
+            <span>IA = adaptacion aprendida</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="controls" aria-label="Controles">
+      <button id="prevBtn" type="button" aria-label="Diapositiva anterior">‹</button>
+      <button id="nextBtn" type="button" aria-label="Diapositiva siguiente">›</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
